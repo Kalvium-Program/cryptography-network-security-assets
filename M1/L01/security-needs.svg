@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" font-family="Segoe UI, Arial, sans-serif"><rect width="960" height="310" fill="#fff"/><rect x="40" y="30" width="270" height="250" rx="8" fill="#fff" stroke="#d5dbe5" stroke-width="1.5"/><rect x="40" y="30" width="270" height="6" fill="#1d4ed8"/><g transform="translate(148 68) scale(2.25)" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <line x1="3" x2="21" y1="22" y2="22" />
+  <line x1="6" x2="6" y1="18" y2="11" />
+  <line x1="10" x2="10" y1="18" y2="11" />
+  <line x1="14" x2="14" y1="18" y2="11" />
+  <line x1="18" x2="18" y1="18" y2="11" />
+  <polygon points="12 2 20 7 4 7" />
+</g><text x="175" y="162" font-size="23" fill="#14213d" font-weight="700" text-anchor="middle">Banking</text><text x="175" y="210" font-size="18" fill="#1d4ed8" font-weight="600" text-anchor="middle">Authentication</text><text x="175" y="245" font-size="17" fill="#5b6472" font-weight="400" text-anchor="middle">Is it really you?</text><rect x="345" y="30" width="270" height="250" rx="8" fill="#fff" stroke="#d5dbe5" stroke-width="1.5"/><rect x="345" y="30" width="270" height="6" fill="#1d4ed8"/><g transform="translate(453 68) scale(2.25)" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+</g><text x="480" y="162" font-size="23" fill="#14213d" font-weight="700" text-anchor="middle">Messaging</text><text x="480" y="210" font-size="18" fill="#1d4ed8" font-weight="600" text-anchor="middle">Confidentiality</text><text x="480" y="245" font-size="17" fill="#5b6472" font-weight="400" text-anchor="middle">Can others read it?</text><rect x="650" y="30" width="270" height="250" rx="8" fill="#fff" stroke="#d5dbe5" stroke-width="1.5"/><rect x="650" y="30" width="270" height="6" fill="#1d4ed8"/><g transform="translate(758 68) scale(2.25)" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <polyline points="7 10 12 15 17 10" />
+  <line x1="12" x2="12" y1="15" y2="3" />
+</g><text x="785" y="162" font-size="23" fill="#14213d" font-weight="700" text-anchor="middle">Downloads</text><text x="785" y="210" font-size="18" fill="#1d4ed8" font-weight="600" text-anchor="middle">Integrity</text><text x="785" y="245" font-size="17" fill="#5b6472" font-weight="400" text-anchor="middle">Was the file changed?</text></svg>
