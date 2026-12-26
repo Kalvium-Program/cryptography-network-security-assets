@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" font-family="Segoe UI, Arial, sans-serif"><rect width="960" height="290" fill="#fff"/><g transform="translate(65 75) scale(2.9166666666666665)" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</g><text x="100" y="190" font-size="20" fill="#14213d" font-weight="700" text-anchor="middle">Asha</text><g transform="translate(825 75) scale(2.9166666666666665)" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</g><text x="860" y="190" font-size="20" fill="#14213d" font-weight="700" text-anchor="middle">Ravi</text><path d="M170 120H300m-9 -6l9 6l-9 6" fill="none" stroke="#5b6472" stroke-width="2"/><path d="M660 120H790m-9 -6l9 6l-9 6" fill="none" stroke="#5b6472" stroke-width="2"/><rect x="320" y="50" width="320" height="140" rx="10" fill="#f5f7fa" stroke="#d5dbe5" stroke-width="1.5"/><text x="480" y="90" font-size="16" fill="#5b6472" font-weight="600" text-anchor="middle">Folded note</text><text x="480" y="128" font-size="20" fill="#14213d" font-weight="400" text-anchor="middle">Project viva moved.</text><text x="480" y="160" font-size="20" fill="#14213d" font-weight="400" text-anchor="middle">Meet at Lab 2, 4 pm.</text><g transform="translate(458 208) scale(1.8333333333333333)" fill="none" stroke="#b42318" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+  <circle cx="12" cy="12" r="3" />
+</g><text x="480" y="275" font-size="17" fill="#b42318" font-weight="600" text-anchor="middle">Anyone who passes it along can read it</text></svg>
