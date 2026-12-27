@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" font-family="Segoe UI, Arial, sans-serif"><rect width="960" height="320" fill="#fff"/><rect x="10" y="8" width="940" height="304" rx="28" fill="#fff0ee"/><text x="480" y="44" font-size="24" fill="#b42318" font-weight="700" text-anchor="middle">Other mechanisms</text><rect x="95" y="62" width="150" height="156" rx="22" fill="#fff"/><g transform="translate(137 89) scale(2.75)" fill="none" stroke="#b42318" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+  <path d="M12 22V12" />
+  <path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7" />
+  <path d="m7.5 4.27 9 5.15" />
+</g><text x="170" y="196" font-size="18" fill="#2b3452" font-weight="600" text-anchor="middle">Traffic padding</text><path d="M287 140H363m-12 -9l12 9l-12 9" fill="none" stroke="#8b93a7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="405" y="62" width="150" height="156" rx="22" fill="#fff"/><g transform="translate(447 89) scale(2.75)" fill="none" stroke="#b42318" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="6" cy="19" r="3" />
+  <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+  <circle cx="18" cy="5" r="3" />
+</g><text x="480" y="196" font-size="18" fill="#2b3452" font-weight="600" text-anchor="middle">Routing control</text><path d="M597 140H673m-12 -9l12 9l-12 9" fill="none" stroke="#8b93a7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="715" y="62" width="150" height="156" rx="22" fill="#fff"/><g transform="translate(757 89) scale(2.75)" fill="none" stroke="#b42318" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" />
+</g><text x="790" y="196" font-size="18" fill="#2b3452" font-weight="600" text-anchor="middle">Notarization</text><rect x="130" y="252" width="700" height="44" rx="22" fill="#fff"/><text x="480" y="281" font-size="19" fill="#2b3452" font-weight="600" text-anchor="middle">Hide patterns, choose safer paths, use a trusted witness</text></svg>

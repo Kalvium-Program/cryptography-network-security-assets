@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" font-family="Segoe UI, Arial, sans-serif"><rect width="960" height="320" fill="#fff"/><rect x="10" y="8" width="940" height="304" rx="28" fill="#e9f8f0"/><text x="480" y="44" font-size="24" fill="#15803d" font-weight="700" text-anchor="middle">Integrity verification</text><rect x="95" y="62" width="150" height="156" rx="22" fill="#fff"/><g transform="translate(137 89) scale(2.75)" fill="none" stroke="#15803d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</g><text x="170" y="196" font-size="18" fill="#2b3452" font-weight="600" text-anchor="middle">Message</text><path d="M287 140H363m-12 -9l12 9l-12 9" fill="none" stroke="#8b93a7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="405" y="62" width="150" height="156" rx="22" fill="#fff"/><g transform="translate(447 89) scale(2.75)" fill="none" stroke="#15803d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" />
+  <path d="M14 13.12c0 2.38 0 6.38-1 8.88" />
+  <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" />
+  <path d="M2 12a10 10 0 0 1 18-6" />
+  <path d="M2 16h.01" />
+  <path d="M21.8 16c.2-2 .131-5.354 0-6" />
+  <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" />
+  <path d="M8.65 22c.21-.66.45-1.32.57-2" />
+  <path d="M9 6.8a6 6 0 0 1 9 5.2v2" />
+</g><text x="480" y="196" font-size="18" fill="#2b3452" font-weight="600" text-anchor="middle">Fingerprint</text><path d="M597 140H673m-12 -9l12 9l-12 9" fill="none" stroke="#8b93a7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="715" y="62" width="150" height="156" rx="22" fill="#fff"/><g transform="translate(757 89) scale(2.75)" fill="none" stroke="#15803d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" />
+  <path d="m9 12 2 2 4-4" />
+</g><text x="790" y="196" font-size="18" fill="#2b3452" font-weight="600" text-anchor="middle">Compare</text><rect x="130" y="252" width="700" height="44" rx="22" fill="#fff"/><text x="480" y="281" font-size="19" fill="#2b3452" font-weight="600" text-anchor="middle">A change gives a different fingerprint</text></svg>
